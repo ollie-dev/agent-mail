@@ -39,7 +39,7 @@
 - [x] Setup wizard ticket 01: `Machine` port on `Context` (.scratch/setup-wizard/issues/01-machine-port.md, spec .scratch/setup-wizard/spec.md) → 034-machine-port
 - [x] Setup wizard ticket 02: `agent-mail setup` tracer bullet: Mandate step, "I'll configure it myself", final check (.scratch/setup-wizard/issues/02-setup-tracer.md, spec .scratch/setup-wizard/spec.md) → 035-setup-tracer
 - [x] Setup wizard ticket 03: Claude Code destination: write the token (.scratch/setup-wizard/issues/03-claude-code-token.md, spec .scratch/setup-wizard/spec.md) → 036-claude-code-token
-- [ ] Setup wizard ticket 04: Claude Code destination: the plugin (.scratch/setup-wizard/issues/04-claude-code-plugin.md, spec .scratch/setup-wizard/spec.md)
+- [x] Setup wizard ticket 04: Claude Code destination: the plugin (.scratch/setup-wizard/issues/04-claude-code-plugin.md, spec .scratch/setup-wizard/spec.md) → 037-claude-code-plugin
 - [ ] Setup wizard ticket 05: Claude Desktop destination (.scratch/setup-wizard/issues/05-claude-desktop.md, spec .scratch/setup-wizard/spec.md)
 - [ ] Setup wizard ticket 06: Connect an existing Mandate (.scratch/setup-wizard/issues/06-connect-existing.md, spec .scratch/setup-wizard/spec.md)
 - [ ] Setup wizard ticket 07: macOS: self-install, upgrade, `install.sh` hands off to `setup` (.scratch/setup-wizard/issues/07-macos-install-upgrade.md, spec .scratch/setup-wizard/spec.md, ADR-0005)

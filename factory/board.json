@@ -838,6 +838,32 @@
       "reason": "",
       "updated": "2026-11-18T22:40:11Z",
       "builder": "a23ba3df633eaf7e4"
+    },
+    {
+      "id": "037-claude-code-plugin",
+      "title": "Claude Code plugin destination",
+      "feature": "Setup wizard ticket 04: Claude Code destination: the plugin (.scratch/setup-wizard/issues/04-claude-code-plugin.md, spec .scratch/setup-wizard/spec.md)",
+      "branch": "factory/037-claude-code-plugin",
+      "stage": "needs-human",
+      "round": 2,
+      "reviews": {
+        "security": "PASS",
+        "ux": "PASS",
+        "ui": "PASS",
+        "code": "PASS"
+      },
+      "history": [
+        {
+          "security": "PASS",
+          "ux": "PASS",
+          "ui": "PASS",
+          "code": "PASS"
+        }
+      ],
+      "nits": [],
+      "reason": "Approver says APPROVE; the merge waits for the human, who was told this rework would not merge.",
+      "updated": "2026-12-27T12:27:37Z",
+      "builder": "a5c6bbca5c7c2f09c"
     }
   ],
   "updated": "2026-11-02T11:12:10Z"
